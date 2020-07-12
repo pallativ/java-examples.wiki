@@ -1,2 +1,8 @@
 Welcome to the java-examples wiki!
-`select * from employee`
+` @Test
+    public void BasicExample() {
+        CompletableFuture<String> future = CompletableFuture.supplyAsync(() -> "Hello");
+        future.thenAccept(t -> {
+            System.out.println(t + " World");
+        });
+    }`
